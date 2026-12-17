@@ -7,7 +7,7 @@ Juego de tres en línea contra una IA entrenada con Q-learning. Hay dos versione
 
 ## Versión web
 
-Abrí `web/index.html` en el navegador. Quien empieza juega con la X y quien responde con la O. Quién empieza alterna en cada partida.
+Jugá directo en el navegador en **[saframa.github.io/tateti](https://saframa.github.io/tateti/)**, o abrí `web/index.html` localmente. Quien empieza juega con la X y quien responde con la O. Quién empieza alterna en cada partida.
 
 La IA tiene una tabla para cada rol: una para cuando empieza (X) y otra para cuando responde (O). Se entrenó por autojuego y se evaluó contra un rival perfecto (minimax): en 5000 partidas por rol, no perdió ninguna. Contra un rival al azar ganó el 99 % como X y el 91 % como O.
 
